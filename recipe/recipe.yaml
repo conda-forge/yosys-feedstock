@@ -2,8 +2,8 @@ schema_version: 1
 
 context:
   name: yosys
-  version: "0.71"
-  sha256: 2ec7c2ee63bb9b4065d6d5fff2786a1455e834f90ede8eb1d47791153ebef2a5
+  version: "0.72"
+  sha256: cd12688be4b32e19eb81f0c25d13e2b9a45bac29476da4f568f97cd2e68b8c9c
 
 package:
   name: ${{ name|lower }}
@@ -17,7 +17,7 @@ source:
     - system-slang.patch
 
 build:
-  number: 2
+  number: 0
   skip: win
 
 requirements:
